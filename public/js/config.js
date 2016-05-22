@@ -1,19 +1,20 @@
-var config = {
-  'current': {
-    'vehicle': {
-      'id': 'toyota_4runner_3',
-      'lift': 2,
-      'color': 'red',
-      'addons': {
-        'bumper_f': 'shrockworks',
-        'sliders': 'steel',
-        'rack': 'whitson'
-      }
-    },
-    'wheel': {
-      'id': 'nitto_mud_grappler'
+var current = {
+  'vehicle': {
+    'id': 'toyota_4runner_3',
+    'lift': 2,
+    'color': 'red',
+    'addons': {
+      'bumper_f': 'shrockworks',
+      'sliders': 'steel',
+      'rack': 'whitson'
     }
   },
+  'wheel': {
+    'id': 'nitto_mud_grappler'
+  }
+};
+
+var config = {
   'vehicles': {
     'toyota_4runner_3': {
       'name': '4Runner',
